@@ -24,5 +24,5 @@ Currently it only supports the regular season and not the playoffs.
 
 ## I like the tool how can I show my affection ?
 
-[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=W3338FV3GEFGG&source=url)
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=RWFAAX4V2BZ6U&source=url)
 
