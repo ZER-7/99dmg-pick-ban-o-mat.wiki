@@ -13,8 +13,11 @@ In the bottom are 3 expander menus that hide the fetched raw data. It can be edi
 ## On what basis are the suggestions/prediction made ?
 The tool uses relative strenght as the primary metric. Strength is estimated by each teams willingness to pick/play/ban a map. Relative strength is just the differnce between the teams values. 
 For example :
+
 Team1 Inferno 	: 3Picks 0 Bans 4Pool  ->  10
+
 Team2 Inferno	: 1Pick  2 Bans 2Pool  ->   0
+
 =>	Team1 is favored on Inferno by +10
 
 ## The tool has a bug/flaw/missing feature when will it be fixed ?
