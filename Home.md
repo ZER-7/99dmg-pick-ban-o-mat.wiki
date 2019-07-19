@@ -23,11 +23,11 @@ Team2 Inferno	: 1Pick  2 Bans 2Pool  ->   0
 ## The tool has a bug/flaw/missing feature when will it be fixed ?
 Whenever I got time and agree with the proposed changes. Time is Money, so donations help speed it up. And there is always the option to change it yourself, since the source code is available.
 
-## What cahnges are currently planned ?
+## What changes are currently planned ?
 Playoff support
 Better suggestions 
 
-## I like the tool how can I show my affection ?
+## I like the tool! How can I show my affection ?
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=RWFAAX4V2BZ6U&source=url)
 
