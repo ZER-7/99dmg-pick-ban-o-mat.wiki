@@ -21,9 +21,11 @@ Team2 Inferno	: 1Pick  2 Bans 2Pool  ->   0
 =>	Team1 is favored on Inferno by +10
 
 ## The tool has a bug/flaw/missing feature when will it be fixed ?
-Since I developed the app in my free time I will do it whenever there is time and I agree with 
+Whenever I got time and agree with the proposed changes. Time is Money, so donations help speed it up. And there is always the option to change it yourself, since the source code is available.
 
-Currently it only supports the regular season and not the playoffs.
+## What cahnges are currently planned ?
+Playoff support
+Better suggestions 
 
 ## I like the tool how can I show my affection ?
 
